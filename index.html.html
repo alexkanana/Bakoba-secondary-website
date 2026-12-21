@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width,initial-scale=1.0">
+    
+    <title>Bakoba Secondary School</title>
+
+    <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:Arial,
+       sans-serif;
+       background:#f4f7fb;
+       color:#222;
+       line-height:1.6;
+    }
+    header{
+      background:#073b66;
+      color:white;
+      padding:18px;
+      display:flex;
+      justify-content:
+      space-between;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+    .logo h2{
+      font-size:23px;
+    }
+    .logo p{
+      font-size:12px;
+      letter-spacinng:wrap;
+      gap:17px;
+    }
+    nav a {
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+
+    }
+    nav a:hover{
+      color:#ffc857;
+    }
+    .hero{
+      min-height:500px;
+      background-color:#111827;/*altenative colour */
+      background-image:
+      linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55))
+      url("images/hero.jpg");
+      background-repeat:no-repeat;
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      padding:40px 20px;
+    }
+    .hero h1 {
+      font-size:43px;
+      margin-bottom:15px;
+    }
+    .hero p {
+font-size:19px;
+margin-bottom:25px;
+    }
+    .btn {
+      display:inline-block;
+      backgrond:#ffc857;
+      color:#073b66;
+      padding:12px 25px;
+      text-decoration:none;
+      border-radius:5px;
+      font-weight:bold;
+    }
+    section {
+      padding:65px 8%;
+      text-align:center;
+    }
+    section h2 {
+      color:#073b66;
+      font-size:30px;
+      margin-bottom:20px;
+    }
+    .intro {
+      max-width:850px;
+      margin:auto;
+    }
+    .content {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:35px;
+      flex-wrap:wrap;
+      margin-top:30px;
+    }
+    .content img {
+      width:100%;
+      max-width:450px;
+      height:280px;
+      object-fit:cover;
+      border-radius:10px;
+    }
+    .text {
+      max-width:450px;
+      text-align:left;
+    }
+    .cards {
+      display:flex;
+      justify-content: center;
+      gap:22px;
+      flex-wrap:wrap;
+      margin-top:30px;
+    }
+    .card {
+      background:white;
+      width:280px;
+      padding:18px;
+      border-radius:10px;
+      box-shadow:0 3px 12px
+      rgba(0,0,0,0.10);
+    }
+    .card img {
+      width;100%;
+      height:180px;
+      object-fit:cover;
+      border-radius:8px;
+      margin-bottom:12px;
+    }
+    .card h3 {
+      color:3073b66;
+      margin-bottom:10px;
+    }
+    .gallery {
+      background:#e8f0f8;
+    } 
+    .gallery-grid {
+      display:grid;
+      grid-template-columns:
+      repeat(auto-fit,minmax(220px,1fr));
+      gap:18px;
+      margin-top:30px;
+    }
+    .gallery-grid img {
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:10px;
+    }
+    .contact {
+      background:#073b66;
+      color:white;
+    }
+    .contact h2 {
+      color:white;
+    }
+    .contact p {
+      margin:10px;
+    }
+    footer {
+      background:#052b49;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+    @media(max-width:700px){
+      header {
+        justify-content:center;
+        gap:15px;
+      }
+    
+    nav {
+      justify-content:center;
+      gap:12px;
+    }
+    .hero h1 {
+      font-size:30px;
+    }
+    section {
+      padding:45px 5%;
+    }
+  }
+  </style>
+  </head>
+  <body>
+
+    <!--HEADER AND NAVIGATION -->
+    <header>
+      <div class="logo">
+        <h2>BAKOBA</h2>
+        <P>SECONDARY SCHOOL</P>
+        </div>
+        <nav>
+          <a href="#home">Home</a>
+          <a href="#about">About us</a>
+          <a
+          href="#academic">Academic</a>
+          <a
+          href="#admission</a>
+          <a href="#life">Student life</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+          </nav>
+          </header>
+          <!--HOME SECTION-->
+          <section class="hero"id="Home">
+            <div>
+              <h1>Welcome to Bakoba Secondary School</h1>
+              <p>Education for feature life</p>
+              <a href="#about"
+              class="btn">Discover Our School</a>
+              </div>
+              </section>
+              <!--ABOUT US SECTION-->
+              <section id="about">
+                <h2>About Our School</h2>
+
+                <div class="content">
+                  <img src="images/about.jpg"
+                  alt="Bakoba Secondary School">
+                  <div class="text">
+                    <h3>Who WE Are</h3>
+                    <P>
+                    Bakoba Secondary School provid quality education and developing responsibilities for their students
+                    </P>
+                  </p>
+                  Our school promote academic excellence,discipline and good values.</p>
+                  </div>
+                  </div>
+                  </section>
+                  
+                </--ACADEMIC SECTION-->
+                <section id="academic"
+                style="background:#e8f0f8;">
+                <h2>Academic Excellence</h2>
+                <p class="intro">
+                  We encourage students to work hard,develop their abilities and achieve their academic goals.
+                  </p>
+
+                  <div class="cards">
+                    <div class="card">
+                      
+                    <img src="images/academics.jpg"
+                     alt="Academic learning">
+                     <h3>Quality education</h3>
+                    <p>promot effective teaching and learning.</p>
+                    </div>
+                    <div class="card">
+                      <img src="images/classroom.jpg"
+                      alt="student in classroom">
+                      <h3>Learning Environment</h3>
+                      <p></p>
+                    </div>Creating a positive environment for learning.</p>
+                    </div>
+                  </div>
+                  </section>
+
+                  <!--STUDENT LIFE SECTION-->
+                  <section id="life"
+                  style="background:#e8f0f8;">
+                  <h2>Student life</h2>
+                  <div class="content">
+                      <img src="images/students.jpg"
+                      alt="student at school">
+                      <div class="text">
+                        <h3>Beyond the classroom</h3>
+                        <p>Students are encouraged to participate in sports,leadership and other education activities.<p>
+                        </div>
+                      </div>
+                      </section>
+
+                      <!--CONTACT SECTION-->
+                      <section class="contact"
+                      id="contact">
+                      <h2>Contact us</h2>
+                      <img src="images/bakoba-school.jpg"
+                      alt="Bakoba secondary School" class="contact-img">
+                      <p><strong>Bakoba Secondary School</strong></p>
+                      <p>Email:bakobasecondary433@gmail.com </p>
+                      <p>Phone: 0755699854 </p>
+                      <p>Location : BUKOBA-KAGERA-TANZANIA</p>
+                      </section>
+                      <!--FOOTER-->
+                      <footer>
+                        <p>
+                          &copy; 2026 Bakoba Secondary School
+                          All right reserved.</p>
+                          </footer>
+                        </body>
+                        </html
